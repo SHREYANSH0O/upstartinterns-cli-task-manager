@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "upstartinterns-task-manager"
+version = "1.0.0"
+description = "A small installable command-line task manager"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+task-manager = "task_manager:main"
+
+[tool.setuptools]
+py-modules = ["task_manager", "text_and_number_tools", "expense_tracker", "contact_book"]
